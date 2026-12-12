@@ -273,6 +273,10 @@ Serve the site from the domain root: the service worker and manifest use root-re
 - The `user_sync` row (settings, presets and the profile photo) is uploaded whole whenever a setting
   changes. It doesn't grow with your history, so it stays small.
 
+## Case study
+
+A write-up of how the storage, sync and conflict merging work, the bugs that shaped them, and what is still untested: [IronTrack case study](https://sumankumarraj-portfolio.vercel.app/projects/irontrack.html).
+
 ## License
 
 MIT (see `LICENSE.txt`). Anyone can use, copy and host the code.
